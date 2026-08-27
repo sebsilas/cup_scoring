@@ -2,6 +2,7 @@
 
 library(tidyverse)
 library(vampr) # Seb's vampr wrapper devtools::install_github("sebsilas/vampr")
+library(melsim) # devtools::install_github("sebsilas/melsim")
 
 samples <- tibble(
   audio_path = list.files(
